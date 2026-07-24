@@ -1,0 +1,235 @@
+body {
+    background-color: black;
+    display: grid;
+    justify-items: center;
+    align-content: center;
+    font-family: 'Gloria Hallelujah', sans-serif;
+    font-size: 1.4rem;
+    color: navy;
+}
+
+#shoppingList span {
+    cursor: pointer;
+    transition: opacity .2s ease;
+}
+
+#shoppingList span:hover {
+    opacity: .7;
+}
+
+#myShoppingList {
+    background: linear-gradient(
+        to bottom, 
+        #fffef9, 
+        #fdfdf2
+    );
+    position: relative;
+    width: 500px;
+    height: auto;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .25);
+    transform: rotate(-1deg);
+}
+
+.list-help {
+    position: absolute;
+    top: 5px;
+    right: 18px;
+    z-index: 5;
+}
+
+#legend-button {
+    background: transparent;
+    border: none;
+    padding: 0;
+    margin: 0;
+    cursor: pointer;
+    position: absolute;
+    top: 6px;
+    right: 12px;
+    z-index: 11;
+} 
+
+#legend-button:focus-visible {
+    outline: 3px solid #a855f7;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+#legend-button img {
+    display: block;
+}
+
+.cool-s {
+    width: 25px;
+    height: auto;
+    display: block;
+    transition: transform .2s ease;
+}
+
+#legend-button:hover .cool-s {
+    transform: scale(1.1) rotate(5deg);
+}
+
+#shopping-legend {
+    position: absolute;
+    top: 47px;
+    right: 22px;
+    width: 260px;
+    padding: 14px 16px;
+    background: linear-gradient(
+        to bottom, 
+        #fffef9, 
+        #fdfdf2
+    );
+    color: navy;
+    border: 1px solid #d8c978;
+    border-radius: 6px;
+    box-shadow: 3px 4px 10px rgba(0, 0, 0, 0.25);
+    font-size: .75rem;
+    line-height: 1.4;
+    z-index: 10;
+}
+
+#shopping-legend p {
+    margin: 4px 0;
+}
+
+#myShoppingList::before {
+    content: "";
+    position:absolute;
+    left: 45px;
+    top: 0;
+    bottom: 0;
+    width: 2px;
+    background-color: #ff8b8b;
+}
+
+.heading {
+    border-bottom: 2px solid #8ecae6;
+    padding-bottom: 0;
+    margin-bottom: 0;
+}
+
+.input { 
+    margin-left: 47px;
+    margin-top: 40px;
+}
+
+#shopping-list li {
+    list-style: none;
+    padding-left: 40px;
+    margin-left: 7px;
+    border-bottom: 2px solid lightblue;
+    color: navy;
+    line-height: 2.2rem;
+}
+
+#add-item ,
+#delete-button, 
+#reset-button, 
+#search-button {
+    background-color: #adbce6;
+    color: #fffef9;
+    border-radius: 10px;
+    font-family: 'Gloria Hallelujah', sans-serif;
+    transition: all .2s ease;
+}
+
+#add-item:hover,
+#delete-button:hover,
+#reset-button:hover,
+#search-button:hover {
+    cursor: pointer;
+    filter: brightness(1.05);
+    transform: translateY(-1px);
+}
+
+#input-for-list {
+    background-color: #fffef9;
+    color: navy;
+    border: 1px solid #bfbfbf;
+    border-radius: 4px;
+    box-shadow:  1px 2px 4px rgba(0, 0, 0, 0.15);
+    padding: 4px 6px;
+    font-family: 'Gloria Hallelujah', sans-serif;
+}
+
+#input-for-list:focus {
+    outline: none;
+    border-color: #6da9ff;
+    box-shadow: 
+        0 0 0 3px rgba(109, 169, 255, .25),
+        0 2px 6px rgba(0, 0, 0, .15);
+}
+
+.search-container {
+    margin-left: 47px;
+}
+
+.button-container {
+    margin-left: 47px;
+}
+
+.search {
+    border-bottom: 2px solid #8ecae6;
+    padding-bottom: 0;
+    margin-bottom: 0;
+    font-family: 'Gloria Hallelujah', sans-serif
+}
+
+#search-list {
+    background-color: #fffef9;
+    color: navy;
+    border: 1px solid #bfbfbf;
+    border-radius: 4px;
+    box-shadow:  1px 2px 4px rgba(0, 0, 0, 0.15);
+    padding: 4px 6px;
+    gap: 10px;
+    font-family: 'Gloria Hallelujah', sans-serif;
+    margin-bottom: 10px;
+
+}
+
+#search-list:focus {
+    outline: none;
+    border-color: #6da9ff;
+    box-shadow: 
+        0 0 0 3px rgba(109, 169, 255, .25),
+        0 2px 6px rgba(0, 0, 0, .15);
+}
+
+#search-list::placeholder, 
+#input-for-list::placeholder {
+    color: navy;
+    opacity: .45;
+    font-family: 'Gloria Hallelujah', sans-serif;
+}
+
+
+.paper-hole {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: radial-gradient(
+        circle at 35% 35%,
+        #f8f8f8 0%,
+        #d8d8d8 70%,
+        #bdbdbd 100%
+    );
+    box-shadow: 
+        inset 2px 2px 3px rgba(255,255,255,.7),
+        inset -2px -2px 4px rgba(0,0,0,.2),
+        0 1px 2px rgba(0,0,0,.08);
+    border: 1px solid rgba(0, 0, 0, 0.08)
+}
+
+.paper-hole-container {
+    position: absolute;
+    top: 15px;
+    bottom: 15px;
+    left: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}

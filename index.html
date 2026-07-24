@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping List</title>
+    <script src="script.js" defer></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Gloria+Hallelujah&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="images/shopping_list_favicon.png">
+    
+</head>
+<body>
+    <section class="myShoppingList" id="myShoppingList">
+        <div class="list-help">
+            <button
+                type="button"
+                id="legend-button"
+                aria-expanded="false"
+                aria-controls="shopping-legend"
+                aria-label="Show shopping list instructions"
+            >
+            <img src="images/shopping_list_legend.png" class="cool-s" alt="" aria-hidden="true">
+        </button>
+        <div id="shopping-legend" class="shopping-legend" hidden>
+            <p><strong>Shopping List Legend</strong></p>
+            <p>When you're shopping, click an item to mark it in your cart.</p>
+            <p>Click it again to remove the line.</p>
+            <p>Check the box to select an item for deletion.</p>
+            <p>Search feature will highlight matching items.</p>
+        </div>
+        </div>
+        <div class="paper-hole-container">
+            <div class="paper-hole"></div>
+            <div class="paper-hole"></div>
+            <div class="paper-hole"></div>
+        </div>
+        <div class="input">
+            <label for="input-for-list" class="heading">What would you like to add to your list?</label><br>
+            <input type="text" name="input-for-list" id="input-for-list">
+            <button type="submit" id="add-item">Add Item</button>
+        </div>
+        <ul id="shopping-list">
+        </ul>
+        <div class="button-container">
+            <button type="button" id="delete-button">Delete</button>
+            <button type="reset" id="reset-button">Reset List</button>
+        </div>
+        <p id="list-message"></p>
+        <div class="search-container">
+            <label for="search-list" class="search">Do you need help finding something?</label>
+            <input type="search" name="search-list" id="search-list" placeholder="Apple">
+            <button type="button" id="search-button">Search</button>
+        </div>
+    </section>
+</body>
+</html>
